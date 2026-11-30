@@ -2,6 +2,8 @@
 
 A Mac app for data analysis with Claude Code. `README.md` covers install, environment, keys and features.
 
+Read docs/MAP.md before exploring the code.
+
 **One rule above all: there is one place where code runs, and every run is recorded.** Claude's `sql` and `python`
 tools and the user's edits and re-runs all go through the server, into numbered, immutable runs in `queries/`, in the
 one kernel the app shows. Protect this in every change.
